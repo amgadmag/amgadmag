@@ -12,7 +12,6 @@
 Cybersecurity specialist with **12+ years** in cyber defense, threat intelligence, and container security across the Middle East and Africa. Now transitioning full-time into **Platform Engineering**.
 
 - 🎓 MSc Cybersecurity, **1st Class Honours** — Munster Technological University, Ireland
-- 
 
 
 ---
