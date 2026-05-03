@@ -37,7 +37,7 @@ Cybersecurity specialist with **12+ years** in cyber defense, threat intelligenc
 
 ## Background
 
-Before this pivot, I spent 8 years advising enterprises and governments across the MENA region:
+Before this pivot, I spent 8 years advising enterprises and governments across the MENA region.
 
 ---
 
