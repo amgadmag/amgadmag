@@ -1,6 +1,6 @@
 # Hi, I'm Amgad Magdy 👋
 
-**Senior Platform Engineer**
+**Senior Platform Engineer | Co-Founder @ Healert OÜ**
 
 🌍 Cairo, Egypt — Open to relocation & remote  
 🔗 [linkedin.com/in/amgadmagdy](https://linkedin.com/in/amgadmagdy)
